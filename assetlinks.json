@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.ramasancicek.taksittakip",
-        "sha256_cert_fingerprints": ["85:A8:46:48:25:2F:76:CA:00:EA:42:EF:40:9B:8D:D4:0F:FF:75:6E:BE:D9:13:02:DD:20:E7:36:2D:A5:CD:85"]
-      }
-    }]
