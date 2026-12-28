@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+  <link rel="manifest" href="/taksittakip/manifest.json">
+<meta name="theme-color" content="#111827">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#312e81" />
@@ -372,6 +374,15 @@
   </style>
 </head>
 <body>
+
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/taksittakip/sw.js');
+    });
+  }
+</script>
+  
   <div id="toast" class="toast"></div>
 
   <section id="authScreen" class="auth-screen">
